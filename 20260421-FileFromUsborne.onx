@@ -10,7 +10,7 @@
     <DefaultLanguageOfText>dut</DefaultLanguageOfText>
   </Header>
   <Product>
-    <RecordReference>UsbornePublishing40072</RecordReference>
+    <RecordReference>9781836069355</RecordReference>
     <NotificationType>03</NotificationType>
     <RecordSourceType>01</RecordSourceType>
     <RecordSourceName>Usborne Publishing</RecordSourceName>
@@ -454,7 +454,7 @@
     </ProductSupply>
   </Product>
   <Product>
-    <RecordReference>UsbornePublishing40572</RecordReference>
+    <RecordReference>9781806070107</RecordReference>
     <NotificationType>03</NotificationType>
     <RecordSourceType>01</RecordSourceType>
     <RecordSourceName>Usborne Publishing</RecordSourceName>
@@ -824,7 +824,7 @@
     </ProductSupply>
   </Product>
   <Product>
-    <RecordReference>UsbornePublishing39679</RecordReference>
+    <RecordReference>9781836067320</RecordReference>
     <NotificationType>03</NotificationType>
     <RecordSourceType>01</RecordSourceType>
     <RecordSourceName>Usborne Publishing</RecordSourceName>
@@ -1206,7 +1206,7 @@
     </ProductSupply>
   </Product>
   <Product>
-    <RecordReference>UsbornePublishing40262</RecordReference>
+    <RecordReference>9781836069744</RecordReference>
     <NotificationType>03</NotificationType>
     <RecordSourceType>01</RecordSourceType>
     <RecordSourceName>Usborne Publishing</RecordSourceName>
@@ -1560,7 +1560,7 @@
     </ProductSupply>
   </Product>
   <Product>
-    <RecordReference>UsbornePublishing40105</RecordReference>
+    <RecordReference>9781836069621</RecordReference>
     <NotificationType>03</NotificationType>
     <RecordSourceType>01</RecordSourceType>
     <RecordSourceName>Usborne Publishing</RecordSourceName>
@@ -1949,7 +1949,7 @@
     </ProductSupply>
   </Product>
   <Product>
-    <RecordReference>UsbornePublishing39622</RecordReference>
+    <RecordReference>9781836067269</RecordReference>
     <NotificationType>03</NotificationType>
     <RecordSourceType>01</RecordSourceType>
     <RecordSourceName>Usborne Publishing</RecordSourceName>
@@ -2321,7 +2321,7 @@
     </ProductSupply>
   </Product>
   <Product>
-    <RecordReference>UsbornePublishing39721</RecordReference>
+    <RecordReference>9781836067542</RecordReference>
     <NotificationType>03</NotificationType>
     <RecordSourceType>01</RecordSourceType>
     <RecordSourceName>Usborne Publishing</RecordSourceName>
