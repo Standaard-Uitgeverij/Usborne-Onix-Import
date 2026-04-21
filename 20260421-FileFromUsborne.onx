@@ -366,7 +366,7 @@
         <ImprintIdentifier>
           <ImprintIDType>01</ImprintIDType>
           <IDTypeName>Virtusales Biblio ID</IDTypeName>
-          <IDValue>1017</IDValue>
+          <IDValue>Usborne Publishers</IDValue>
         </ImprintIdentifier>
         <ImprintName>Uitgeverij Usborne</ImprintName>
       </Imprint>
@@ -737,7 +737,7 @@
         <ImprintIdentifier>
           <ImprintIDType>01</ImprintIDType>
           <IDTypeName>Virtusales Biblio ID</IDTypeName>
-          <IDValue>1017</IDValue>
+          <IDValue>Usborne Publishers</IDValue>
         </ImprintIdentifier>
         <ImprintName>Uitgeverij Usborne</ImprintName>
       </Imprint>
@@ -1110,7 +1110,7 @@
         <ImprintIdentifier>
           <ImprintIDType>01</ImprintIDType>
           <IDTypeName>Virtusales Biblio ID</IDTypeName>
-          <IDValue>1017</IDValue>
+          <IDValue>Usborne Publishers</IDValue>
         </ImprintIdentifier>
         <ImprintName>Uitgeverij Usborne</ImprintName>
       </Imprint>
@@ -1475,7 +1475,7 @@
         <ImprintIdentifier>
           <ImprintIDType>01</ImprintIDType>
           <IDTypeName>Virtusales Biblio ID</IDTypeName>
-          <IDValue>1017</IDValue>
+          <IDValue>Usborne Publishers</IDValue>
         </ImprintIdentifier>
         <ImprintName>Uitgeverij Usborne</ImprintName>
       </Imprint>
@@ -1865,7 +1865,7 @@
         <ImprintIdentifier>
           <ImprintIDType>01</ImprintIDType>
           <IDTypeName>Virtusales Biblio ID</IDTypeName>
-          <IDValue>1017</IDValue>
+          <IDValue>Usborne Publishers</IDValue>
         </ImprintIdentifier>
         <ImprintName>Uitgeverij Usborne</ImprintName>
       </Imprint>
@@ -2232,7 +2232,7 @@
         <ImprintIdentifier>
           <ImprintIDType>01</ImprintIDType>
           <IDTypeName>Virtusales Biblio ID</IDTypeName>
-          <IDValue>1017</IDValue>
+          <IDValue>Usborne Publishers</IDValue>
         </ImprintIdentifier>
         <ImprintName>Uitgeverij Usborne</ImprintName>
       </Imprint>
@@ -2608,7 +2608,7 @@
         <ImprintIdentifier>
           <ImprintIDType>01</ImprintIDType>
           <IDTypeName>Virtusales Biblio ID</IDTypeName>
-          <IDValue>1017</IDValue>
+          <IDValue>Usborne Publishers</IDValue>
         </ImprintIdentifier>
         <ImprintName>Uitgeverij Usborne</ImprintName>
       </Imprint>
