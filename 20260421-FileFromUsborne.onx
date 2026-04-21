@@ -500,7 +500,7 @@
       </Measure>
       <Measure>
         <MeasureType>02</MeasureType>
-        <Measurement>209.9</Measurement>
+        <Measurement>209</Measurement>
         <MeasureUnitCode>mm</MeasureUnitCode>
       </Measure>
       <Measure>
@@ -861,7 +861,7 @@
       </ProductFormFeature>
       <Measure>
         <MeasureType>01</MeasureType>
-        <Measurement>219.6</Measurement>
+        <Measurement>219</Measurement>
         <MeasureUnitCode>mm</MeasureUnitCode>
       </Measure>
       <Measure>
@@ -871,7 +871,7 @@
       </Measure>
       <Measure>
         <MeasureType>02</MeasureType>
-        <Measurement>209.3</Measurement>
+        <Measurement>209</Measurement>
         <MeasureUnitCode>mm</MeasureUnitCode>
       </Measure>
       <Measure>
@@ -881,7 +881,7 @@
       </Measure>
       <Measure>
         <MeasureType>03</MeasureType>
-        <Measurement>16.6</Measurement>
+        <Measurement>16</Measurement>
         <MeasureUnitCode>mm</MeasureUnitCode>
       </Measure>
       <Measure>
@@ -1255,7 +1255,7 @@
       </Measure>
       <Measure>
         <MeasureType>03</MeasureType>
-        <Measurement>13.5</Measurement>
+        <Measurement>13</Measurement>
         <MeasureUnitCode>mm</MeasureUnitCode>
       </Measure>
       <Measure>
@@ -1990,7 +1990,7 @@
       <ProductFormDescription>Sewn</ProductFormDescription>
       <Measure>
         <MeasureType>01</MeasureType>
-        <Measurement>249.7</Measurement>
+        <Measurement>249</Measurement>
         <MeasureUnitCode>mm</MeasureUnitCode>
       </Measure>
       <Measure>
@@ -2000,7 +2000,7 @@
       </Measure>
       <Measure>
         <MeasureType>02</MeasureType>
-        <Measurement>217.8</Measurement>
+        <Measurement>217</Measurement>
         <MeasureUnitCode>mm</MeasureUnitCode>
       </Measure>
       <Measure>
@@ -2010,7 +2010,7 @@
       </Measure>
       <Measure>
         <MeasureType>03</MeasureType>
-        <Measurement>11.2</Measurement>
+        <Measurement>11</Measurement>
         <MeasureUnitCode>mm</MeasureUnitCode>
       </Measure>
       <Measure>
