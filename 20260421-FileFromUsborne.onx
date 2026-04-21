@@ -1,0 +1,2692 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+<ONIXMessage release="3.0" xmlns="http://ns.editeur.org/onix/3.0/reference">
+  <Header>
+    <Sender>
+      <SenderName>Usborne Publishing</SenderName>
+      <ContactName>Sophie Thresher</ContactName>
+      <EmailAddress>sophie.thresher@usborne.co.uk</EmailAddress>
+    </Sender>
+    <SentDateTime>20260320</SentDateTime>
+    <DefaultLanguageOfText>dut</DefaultLanguageOfText>
+  </Header>
+  <Product>
+    <RecordReference>UsbornePublishing40072</RecordReference>
+    <NotificationType>03</NotificationType>
+    <RecordSourceType>01</RecordSourceType>
+    <RecordSourceName>Usborne Publishing</RecordSourceName>
+    <ProductIdentifier>
+      <ProductIDType>01</ProductIDType>
+      <IDTypeName>Virtusales Biblio ID</IDTypeName>
+      <IDValue>40072</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>02</ProductIDType>
+      <IDValue>1836069359</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>03</ProductIDType>
+      <IDValue>9781836069355</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>15</ProductIDType>
+      <IDValue>9781836069355</IDValue>
+    </ProductIdentifier>
+    <Barcode>
+      <BarcodeType>00</BarcodeType>
+      <PositionOnProduct>00</PositionOnProduct>
+    </Barcode>
+    <DescriptiveDetail>
+      <ProductComposition>00</ProductComposition>
+      <ProductForm>BC</ProductForm>
+      <ProductFormFeature>
+        <ProductFormFeatureType>13</ProductFormFeatureType>
+        <ProductFormFeatureValue>01</ProductFormFeatureValue>
+      </ProductFormFeature>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>276</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>10.866142</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>216</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>8.503937</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>10</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>0.393701</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>08</MeasureType>
+        <Measurement>520</Measurement>
+        <MeasureUnitCode>gr</MeasureUnitCode>
+      </Measure>
+      <Collection>
+        <CollectionType>10</CollectionType>
+        <TitleDetail>
+          <TitleType>01</TitleType>
+          <TitleElement>
+            <TitleElementLevel>02</TitleElementLevel>
+            <TitleText>Groot doeboek</TitleText>
+          </TitleElement>
+        </TitleDetail>
+      </Collection>
+      <TitleDetail>
+        <TitleType>01</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <NoPrefix />
+          <TitleWithoutPrefix>Eenhoorns</TitleWithoutPrefix>
+        </TitleElement>
+      </TitleDetail>
+      <Contributor>
+        <SequenceNumber>1</SequenceNumber>
+        <ContributorRole>A01</ContributorRole>
+        <PersonName>Kirsteen Robson</PersonName>
+        <PersonNameInverted>Robson, Kirsteen</PersonNameInverted>
+        <NamesBeforeKey>Kirsteen</NamesBeforeKey>
+        <KeyNames>Robson</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>2</SequenceNumber>
+        <ContributorRole>A12</ContributorRole>
+        <PersonName>Christine Sheldon</PersonName>
+        <PersonNameInverted>Sheldon, Christine</PersonNameInverted>
+        <NamesBeforeKey>Christine</NamesBeforeKey>
+        <KeyNames>Sheldon</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>3</SequenceNumber>
+        <ContributorRole>B06</ContributorRole>
+        <PersonName>Els Peeters</PersonName>
+        <PersonNameInverted>Peeters, Els</PersonNameInverted>
+        <NamesBeforeKey>Els</NamesBeforeKey>
+        <KeyNames>Peeters</KeyNames>
+      </Contributor>
+      <ContributorStatement>Illustrated by Christine Sheldon</ContributorStatement>
+      <NoEdition />
+      <Language>
+        <LanguageRole>01</LanguageRole>
+        <LanguageCode>dut</LanguageCode>
+      </Language>
+      <Language>
+        <LanguageRole>02</LanguageRole>
+        <LanguageCode>eng</LanguageCode>
+      </Language>
+      <Extent>
+        <ExtentType>00</ExtentType>
+        <ExtentValue>96</ExtentValue>
+        <ExtentUnit>03</ExtentUnit>
+      </Extent>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF021040</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Games &amp; Activities / Puzzles</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF001000</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Activity Books / General</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF001010</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Activity Books / Coloring</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF001020</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Activity Books / Sticker</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>32</SubjectSchemeIdentifier>
+        <SubjectCode>228</SubjectCode>
+        <SubjectHeadingText>228 - Speel- en leerboeken (&lt; 12 jaar)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YBGC</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s interactive and activity: drawing, colouring and painting</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YNVP</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s / Teenage general interest: Puzzles and quizzes</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YNXB5</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s / Teenage general interest: Unicorns</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>98</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>5AD</SubjectCode>
+        <SubjectHeadingText>Interest age: from c 4 years</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>97</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>4Z-GB-ACF</SubjectCode>
+        <SubjectHeadingText>For National Curriculum Key Stage 1 (England and Wales)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>97</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>4Z-GB-NCA</SubjectCode>
+        <SubjectHeadingText>For National Curriculum Early Years / Foundation Stage (Northern Ireland)</SubjectHeadingText>
+      </Subject>
+      <Audience>
+        <AudienceCodeType>01</AudienceCodeType>
+        <AudienceCodeValue>02</AudienceCodeValue>
+      </Audience>
+      <AudienceRange>
+        <AudienceRangeQualifier>17</AudienceRangeQualifier>
+        <AudienceRangePrecision>03</AudienceRangePrecision>
+        <AudienceRangeValue>4</AudienceRangeValue>
+        <AudienceRangePrecision>04</AudienceRangePrecision>
+        <AudienceRangeValue>7</AudienceRangeValue>
+      </AudienceRange>
+    </DescriptiveDetail>
+    <CollateralDetail>
+      <TextContent>
+        <TextType>03</TextType>
+        <ContentAudience>00</ContentAudience>
+        <Text textformat="02" language="dut"><![CDATA[Van doolhoven in betoverde bossen en kristalgrotten tot zoek-de-verschillen en verbind-de-punten: kinderen beleven urenlang plezier met dit prachtig ge llustreerde boek. Daarnaast leren ze stap voor stap eenhoorns tekenen, kunnen ze schitterende platen inkleuren en magische sc nes compleet maken met de stickers uit het boek. De acht vellen met uitdrukfiguren bevatten onder andere staande eenhoorns, maskers en hangdecoraties, een dubbelzijdige legpuzzel om op te lossen en leuke memory- en matchspelletjes.]]></Text>
+      </TextContent>
+      <SupportingResource>
+        <ResourceContentType>02</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1221694&amp;cat=backcover&amp;size=web&amp;id=40072</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250903</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>01</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1221666&amp;cat=default&amp;size=usborneweb&amp;id=40072</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250903</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1221749&amp;cat=spread-1&amp;size=large&amp;id=40072</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250903</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1221812&amp;cat=spread-2&amp;size=large&amp;id=40072</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250903</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1221829&amp;cat=spread-3&amp;size=large&amp;id=40072</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250903</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1221853&amp;cat=spread-4&amp;size=large&amp;id=40072</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250903</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1221881&amp;cat=spread-5&amp;size=large&amp;id=40072</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250903</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1221901&amp;cat=spread-6&amp;size=large&amp;id=40072</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250903</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1336153&amp;cat=spread-7&amp;size=large&amp;id=40072</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250903</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1221949&amp;cat=spread-8&amp;size=large&amp;id=40072</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250903</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1221978&amp;cat=spread-9&amp;size=large&amp;id=40072</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250903</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+    </CollateralDetail>
+    <PublishingDetail>
+      <Imprint>
+        <ImprintIdentifier>
+          <ImprintIDType>01</ImprintIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1017</IDValue>
+        </ImprintIdentifier>
+        <ImprintName>Uitgeverij Usborne</ImprintName>
+      </Imprint>
+      <Publisher>
+        <PublishingRole>01</PublishingRole>
+        <PublisherIdentifier>
+          <PublisherIDType>01</PublisherIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1006</IDValue>
+        </PublisherIdentifier>
+        <PublisherName>Usborne Publishing</PublisherName>
+      </Publisher>
+      <CityOfPublication>London</CityOfPublication>
+      <CountryOfPublication>GB</CountryOfPublication>
+      <ProductContact>
+        <ProductContactRole>10</ProductContactRole>
+        <ProductContactName>Standaard Uitgeverij</ProductContactName>
+        <EmailAddress>www.standaarduitgeverij.be</EmailAddress>
+      </ProductContact>
+      <PublishingStatus>04</PublishingStatus>
+      <PublishingDate>
+        <PublishingDateRole>01</PublishingDateRole>
+        <Date dateformat="00">20260303</Date>
+      </PublishingDate>
+      <SalesRights>
+        <SalesRightsType>01</SalesRightsType>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </SalesRights>
+      <ROWSalesRightsType>00</ROWSalesRightsType>
+    </PublishingDetail>
+    <ProductSupply>
+      <Market>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </Market>
+      <SupplyDetail>
+        <Supplier>
+          <SupplierRole>13</SupplierRole>
+          <SupplierName>Standaard</SupplierName>
+        </Supplier>
+        <ProductAvailability>20</ProductAvailability>
+        <Price>
+          <PriceType>01</PriceType>
+          <PriceAmount>12.99</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>Z</TaxRateCode>
+            <TaxRatePercent>0</TaxRatePercent>
+            <TaxableAmount>12.99</TaxableAmount>
+            <TaxAmount>0.00</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260303</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+        <Price>
+          <PriceType>02</PriceType>
+          <PriceAmount>12.99</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>Z</TaxRateCode>
+            <TaxRatePercent>0</TaxRatePercent>
+            <TaxableAmount>12.99</TaxableAmount>
+            <TaxAmount>0.00</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260303</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+      </SupplyDetail>
+    </ProductSupply>
+  </Product>
+  <Product>
+    <RecordReference>UsbornePublishing40572</RecordReference>
+    <NotificationType>03</NotificationType>
+    <RecordSourceType>01</RecordSourceType>
+    <RecordSourceName>Usborne Publishing</RecordSourceName>
+    <ProductIdentifier>
+      <ProductIDType>01</ProductIDType>
+      <IDTypeName>Virtusales Biblio ID</IDTypeName>
+      <IDValue>40572</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>02</ProductIDType>
+      <IDValue>1806070103</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>03</ProductIDType>
+      <IDValue>9781806070107</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>15</ProductIDType>
+      <IDValue>9781806070107</IDValue>
+    </ProductIdentifier>
+    <DescriptiveDetail>
+      <ProductComposition>00</ProductComposition>
+      <ProductForm>BH</ProductForm>
+      <ProductFormFeature>
+        <ProductFormFeatureType>19</ProductFormFeatureType>
+        <ProductFormFeatureValue>10</ProductFormFeatureValue>
+        <ProductFormFeatureDescription>&lt;b&gt;WAARSCHUWING!&lt;/b&gt; Dit product bevat gevaarlijke knoopbatterijen (LR1130). Lever lege batterijen zo snel mogelijk in. Houd nieuwe en lege batterijen buiten het bereik van kinderen. Batterijen kunnen ernstige verwondingen veroorzaken als ze worden ingeslikt of in een deel van het lichaam terechtkomen. Raadpleeg onmiddellijk een arts als u denkt dat een batterij is ingeslikt of in een deel van het lichaam is terechtgekomen. Verschillende soorten batterijen (alkaline en zink) of nieuwe en lege batterijen niet door elkaar gebruiken. Alleen batterijen gebruiken van hetzelfde aanbevolen (of daaraan gelijkwaardige) soort. Batterijen plaatsen met de juiste polariteit. Lege batterijen uit het product verwijderen. Voorkom kortsluiting. Gooi geen batterijen in het vuur. Batterijen nooit in het product laten zitten als het product lange tijd niet gebruikt wordt. Schakel het product uit wanneer je het niet gebruikt, om de levensduur van de batterij te verlengen. Niet-oplaadbare batterijen nooit opladen. Oplaadbare batterijen uit het product verwijderen voor het opladen. Oplaadbare batterijen alleen opladen onder toezicht van een volwassene. Laat een kind dit product nooit gebruiken zonder dat het deksel van het batterijcompartiment is vastgeschroefd. Dit product bevat batterijen en elektronica die schadelijk kunnen zijn voor het milieu; gooi ze niet weg, maar lever ze in bij het verzamelpunt voor klein chemisch afval. Geschikt blusmiddel: poederblusser. De LR1130 is een niet-oplaadbare alkaline-mangaanbatterij die grafiet bevat. Gewicht: 1,2 g, 80 mAh, minimale gemiddelde gebruiksduur: 1 uur.  BATTERIJ - Producent:      Geproduceerd in:      Datum: Bewaar deze informatie. Instructies voor het verwijderen en vervangen van batterijen. Het vervangen van de batterij moet altijd door een volwassene worden gedaan. Draai de geborgde schroef los met een schroevendraaier, verwijder het deksel van het batterijcompartiment en houd het uit de buurt van kinderen. Plaats de nieuwe knoopbatterijen (3 x LR1130) zoals aangegeven (+/-) in het batterijcompartiment. Leg het deksel terug op het compartiment en draai de geborgde schroef weer vast.</ProductFormFeatureDescription>
+      </ProductFormFeature>
+      <ProductFormFeature>
+        <ProductFormFeatureType>13</ProductFormFeatureType>
+        <ProductFormFeatureValue>01</ProductFormFeatureValue>
+      </ProductFormFeature>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>219</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>8.622047</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>209.9</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>8.26378</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>17</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>0.669291</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>08</MeasureType>
+        <Measurement>360</Measurement>
+        <MeasureUnitCode>gr</MeasureUnitCode>
+      </Measure>
+      <ProductClassification>
+        <ProductClassificationType>03</ProductClassificationType>
+        <ProductClassificationCode>4901990000</ProductClassificationCode>
+        <Percent>100.000</Percent>
+      </ProductClassification>
+      <Collection>
+        <CollectionType>10</CollectionType>
+        <CollectionIdentifier>
+          <CollectionIDType>01</CollectionIDType>
+          <IDTypeName>Virtusales Biblio Group Code</IDTypeName>
+          <IDValue>Muziekboek</IDValue>
+        </CollectionIdentifier>
+        <TitleDetail>
+          <TitleType>01</TitleType>
+          <TitleElement>
+            <TitleElementLevel>02</TitleElementLevel>
+            <TitleText>Muziekboek</TitleText>
+          </TitleElement>
+        </TitleDetail>
+      </Collection>
+      <TitleDetail>
+        <TitleType>01</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <NoPrefix />
+          <TitleWithoutPrefix>Rustig luisteren</TitleWithoutPrefix>
+        </TitleElement>
+      </TitleDetail>
+      <Contributor>
+        <SequenceNumber>1</SequenceNumber>
+        <ContributorRole>A01</ContributorRole>
+        <PersonName>Sam Taplin</PersonName>
+        <PersonNameInverted>Taplin, Sam</PersonNameInverted>
+        <NamesBeforeKey>Sam</NamesBeforeKey>
+        <KeyNames>Taplin</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>2</SequenceNumber>
+        <ContributorRole>A12</ContributorRole>
+        <CorporateName>Elsa Martins</CorporateName>
+        <CorporateNameInverted>Elsa Martins</CorporateNameInverted>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>3</SequenceNumber>
+        <ContributorRole>B06</ContributorRole>
+        <PersonName>Els Peeters</PersonName>
+        <PersonNameInverted>Peeters, Els</PersonNameInverted>
+        <NamesBeforeKey>Els</NamesBeforeKey>
+        <KeyNames>Peeters</KeyNames>
+      </Contributor>
+      <ContributorStatement>Sam Taplin, illustrated by Elsa Martins</ContributorStatement>
+      <NoEdition />
+      <Language>
+        <LanguageRole>01</LanguageRole>
+        <LanguageCode>dut</LanguageCode>
+      </Language>
+      <Language>
+        <LanguageRole>02</LanguageRole>
+        <LanguageCode>eng</LanguageCode>
+      </Language>
+      <Extent>
+        <ExtentType>00</ExtentType>
+        <ExtentValue>10</ExtentValue>
+        <ExtentUnit>03</ExtentUnit>
+      </Extent>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF001000</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Activity Books / General</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF007040</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Biography &amp; Autobiography / Music</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF036000</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Music / General</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>32</SubjectSchemeIdentifier>
+        <SubjectCode>221</SubjectCode>
+        <SubjectHeadingText>221 - Muziek (&lt; 12 jaar)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YBG</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s interactive and activity books and kits</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YNC</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s / Teenage general interest: Music and musicians</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YBCB</SubjectCode>
+        <SubjectHeadingText>Baby books</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>98</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>5ABB</SubjectCode>
+        <SubjectHeadingText>For babies from birth</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>97</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>4Z-GB-ACA</SubjectCode>
+        <SubjectHeadingText>For National Curriculum Early Years (England and Wales)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>97</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>4CA</SubjectCode>
+        <SubjectHeadingText>For pre-school learning</SubjectHeadingText>
+      </Subject>
+      <Audience>
+        <AudienceCodeType>01</AudienceCodeType>
+        <AudienceCodeValue>02</AudienceCodeValue>
+      </Audience>
+      <AudienceRange>
+        <AudienceRangeQualifier>16</AudienceRangeQualifier>
+        <AudienceRangePrecision>03</AudienceRangePrecision>
+        <AudienceRangeValue>0</AudienceRangeValue>
+        <AudienceRangePrecision>04</AudienceRangePrecision>
+        <AudienceRangeValue>24</AudienceRangeValue>
+      </AudienceRange>
+    </DescriptiveDetail>
+    <CollateralDetail>
+      <TextContent>
+        <TextType>03</TextType>
+        <ContentAudience>00</ContentAudience>
+        <Text textformat="02" language="dut"><![CDATA[Kleine kinderen zullen het heerlijk vinden om weg te kruipen met dit rustgevende muziekboek. Druk eenvoudig op de pagina's om te luisteren naar vijf kalmerende klassieke melodie n, waaronder speciaal bewerkte muziek van Schubert, Haydn en Faur . Met betoverende illustraties van Elsa Martins, waarop otters, koala's en leeuwen te zien zijn die van de muziek genieten.]]></Text>
+      </TextContent>
+      <SupportingResource>
+        <ResourceContentType>02</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1230800&amp;cat=backcover&amp;size=web&amp;id=40572</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250917</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>01</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1230789&amp;cat=default&amp;size=usborneweb&amp;id=40572</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250917</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1235459&amp;cat=spread-5&amp;size=large&amp;id=40572</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250924</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1235471&amp;cat=spread-6&amp;size=large&amp;id=40572</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250924</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1235524&amp;cat=spread-7&amp;size=large&amp;id=40572</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250924</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+    </CollateralDetail>
+    <PublishingDetail>
+      <Imprint>
+        <ImprintIdentifier>
+          <ImprintIDType>01</ImprintIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1017</IDValue>
+        </ImprintIdentifier>
+        <ImprintName>Uitgeverij Usborne</ImprintName>
+      </Imprint>
+      <Publisher>
+        <PublishingRole>01</PublishingRole>
+        <PublisherIdentifier>
+          <PublisherIDType>01</PublisherIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1006</IDValue>
+        </PublisherIdentifier>
+        <PublisherName>Usborne Publishing</PublisherName>
+      </Publisher>
+      <CityOfPublication>London</CityOfPublication>
+      <CountryOfPublication>GB</CountryOfPublication>
+      <ProductContact>
+        <ProductContactRole>10</ProductContactRole>
+        <ProductContactName>Standaard Uitgeverij</ProductContactName>
+        <EmailAddress>www.standaarduitgeverij.be</EmailAddress>
+      </ProductContact>
+      <PublishingStatus>04</PublishingStatus>
+      <PublishingDate>
+        <PublishingDateRole>01</PublishingDateRole>
+        <Date dateformat="00">20260303</Date>
+      </PublishingDate>
+      <SalesRights>
+        <SalesRightsType>01</SalesRightsType>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </SalesRights>
+      <ROWSalesRightsType>00</ROWSalesRightsType>
+    </PublishingDetail>
+    <ProductSupply>
+      <Market>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </Market>
+      <SupplyDetail>
+        <Supplier>
+          <SupplierRole>13</SupplierRole>
+          <SupplierName>Standaard</SupplierName>
+        </Supplier>
+        <ProductAvailability>20</ProductAvailability>
+        <Price>
+          <PriceType>01</PriceType>
+          <PriceAmount>15.59</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>R</TaxRateCode>
+            <TaxRatePercent>9</TaxRatePercent>
+            <TaxableAmount>15.59</TaxableAmount>
+            <TaxAmount>1.40</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260303</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+        <Price>
+          <PriceType>02</PriceType>
+          <PriceAmount>16.99</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>R</TaxRateCode>
+            <TaxRatePercent>9</TaxRatePercent>
+            <TaxableAmount>15.59</TaxableAmount>
+            <TaxAmount>1.40</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260303</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+      </SupplyDetail>
+    </ProductSupply>
+  </Product>
+  <Product>
+    <RecordReference>UsbornePublishing39679</RecordReference>
+    <NotificationType>03</NotificationType>
+    <RecordSourceType>01</RecordSourceType>
+    <RecordSourceName>Usborne Publishing</RecordSourceName>
+    <ProductIdentifier>
+      <ProductIDType>01</ProductIDType>
+      <IDTypeName>Virtusales Biblio ID</IDTypeName>
+      <IDValue>39679</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>02</ProductIDType>
+      <IDValue>1836067321</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>03</ProductIDType>
+      <IDValue>9781836067320</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>15</ProductIDType>
+      <IDValue>9781836067320</IDValue>
+    </ProductIdentifier>
+    <DescriptiveDetail>
+      <ProductComposition>00</ProductComposition>
+      <ProductForm>BH</ProductForm>
+      <ProductFormFeature>
+        <ProductFormFeatureType>19</ProductFormFeatureType>
+        <ProductFormFeatureValue>10</ProductFormFeatureValue>
+        <ProductFormFeatureDescription>&lt;b&gt;WAARSCHUWING!&lt;/b&gt; Dit product bevat gevaarlijke knoopbatterijen (LR1130). Lever lege batterijen zo snel mogelijk in. Houd nieuwe en lege batterijen buiten het bereik van kinderen. Batterijen kunnen ernstige verwondingen veroorzaken als ze worden ingeslikt of in een deel van het lichaam terechtkomen. Raadpleeg onmiddellijk een arts als u denkt dat een batterij is ingeslikt of in een deel van het lichaam is terechtgekomen. Verschillende soorten batterijen (alkaline en zink) of nieuwe en lege batterijen niet door elkaar gebruiken. Alleen batterijen gebruiken van hetzelfde aanbevolen (of daaraan gelijkwaardige) soort. Batterijen plaatsen met de juiste polariteit. Lege batterijen uit het product verwijderen. Voorkom kortsluiting. Gooi geen batterijen in het vuur. Batterijen nooit in het product laten zitten als het product lange tijd niet gebruikt wordt. Schakel het product uit wanneer je het niet gebruikt, om de levensduur van de batterij te verlengen. Niet-oplaadbare batterijen nooit opladen. Oplaadbare batterijen uit het product verwijderen voor het opladen. Oplaadbare batterijen alleen opladen onder toezicht van een volwassene. Laat een kind dit product nooit gebruiken zonder dat het deksel van het batterijcompartiment is vastgeschroefd. Dit product bevat batterijen en elektronica die schadelijk kunnen zijn voor het milieu; gooi ze niet weg, maar lever ze in bij het verzamelpunt voor klein chemisch afval. Geschikt blusmiddel: poederblusser. De LR1130 is een niet-oplaadbare alkaline-mangaanbatterij die grafiet bevat. Gewicht: 1,2 g, 80 mAh, minimale gemiddelde gebruiksduur: 1 uur.  BATTERIJ - Producent:      Geproduceerd in:      Datum: Bewaar deze informatie. Instructies voor het verwijderen en vervangen van batterijen. Het vervangen van de batterij moet altijd door een volwassene worden gedaan. Draai de geborgde schroef los met een schroevendraaier, verwijder het deksel van het batterijcompartiment en houd het uit de buurt van kinderen. Plaats de nieuwe knoopbatterijen (3 x LR1130) zoals aangegeven (+/-) in het batterijcompartiment. Leg het deksel terug op het compartiment en draai de geborgde schroef weer vast.</ProductFormFeatureDescription>
+      </ProductFormFeature>
+      <ProductFormFeature>
+        <ProductFormFeatureType>13</ProductFormFeatureType>
+        <ProductFormFeatureValue>01</ProductFormFeatureValue>
+      </ProductFormFeature>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>219.6</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>8.645669</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>209.3</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>8.240157</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>16.6</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>0.653543</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>08</MeasureType>
+        <Measurement>360</Measurement>
+        <MeasureUnitCode>gr</MeasureUnitCode>
+      </Measure>
+      <ProductClassification>
+        <ProductClassificationType>03</ProductClassificationType>
+        <ProductClassificationCode>4901990000</ProductClassificationCode>
+        <Percent>100.000</Percent>
+      </ProductClassification>
+      <Collection>
+        <CollectionType>10</CollectionType>
+        <CollectionIdentifier>
+          <CollectionIDType>01</CollectionIDType>
+          <IDTypeName>Virtusales Biblio Group Code</IDTypeName>
+          <IDValue>Muziekboek</IDValue>
+        </CollectionIdentifier>
+        <TitleDetail>
+          <TitleType>01</TitleType>
+          <TitleElement>
+            <TitleElementLevel>02</TitleElementLevel>
+            <TitleText>Muziekboek</TitleText>
+          </TitleElement>
+        </TitleDetail>
+      </Collection>
+      <TitleDetail>
+        <TitleType>01</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <NoPrefix />
+          <TitleWithoutPrefix>Het carnaval der dieren</TitleWithoutPrefix>
+        </TitleElement>
+      </TitleDetail>
+      <Contributor>
+        <SequenceNumber>1</SequenceNumber>
+        <ContributorRole>A01</ContributorRole>
+        <PersonName>Fiona Watt</PersonName>
+        <PersonNameInverted>Watt, Fiona</PersonNameInverted>
+        <NamesBeforeKey>Fiona</NamesBeforeKey>
+        <KeyNames>Watt</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>2</SequenceNumber>
+        <ContributorRole>A12</ContributorRole>
+        <PersonName>Katie Melrose</PersonName>
+        <PersonNameInverted>Melrose, Katie</PersonNameInverted>
+        <NamesBeforeKey>Katie</NamesBeforeKey>
+        <KeyNames>Melrose</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>3</SequenceNumber>
+        <ContributorRole>B06</ContributorRole>
+        <PersonName>Els Peeters</PersonName>
+        <PersonNameInverted>Peeters, Els</PersonNameInverted>
+        <NamesBeforeKey>Els</NamesBeforeKey>
+        <KeyNames>Peeters</KeyNames>
+      </Contributor>
+      <ContributorStatement>Usborne</ContributorStatement>
+      <NoEdition />
+      <Language>
+        <LanguageRole>01</LanguageRole>
+        <LanguageCode>dut</LanguageCode>
+      </Language>
+      <Language>
+        <LanguageRole>02</LanguageRole>
+        <LanguageCode>eng</LanguageCode>
+      </Language>
+      <Extent>
+        <ExtentType>00</ExtentType>
+        <ExtentValue>10</ExtentValue>
+        <ExtentUnit>03</ExtentUnit>
+      </Extent>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JUV031040</SubjectCode>
+        <SubjectHeadingText>JUVENILE FICTION / Performing Arts / Music</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JUV029000</SubjectCode>
+        <SubjectHeadingText>JUVENILE FICTION / Science &amp; Nature / General</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>32</SubjectSchemeIdentifier>
+        <SubjectCode>221</SubjectCode>
+        <SubjectHeadingText>221 - Muziek (&lt; 12 jaar)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>32</SubjectSchemeIdentifier>
+        <SubjectCode>271</SubjectCode>
+        <SubjectHeadingText>271 - Peuterboeken</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YBG</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s interactive and activity books and kits</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YNC</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s / Teenage general interest: Music and musicians</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YNN</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s / Teenage general interest: Nature, animals, the natural world</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>98</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>5AC</SubjectCode>
+        <SubjectHeadingText>Interest age: from c 3 years</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>99</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>6CA</SubjectCode>
+        <SubjectHeadingText>Classical style</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>97</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>4Z-GB-ACA</SubjectCode>
+        <SubjectHeadingText>For National Curriculum Early Years (England and Wales)</SubjectHeadingText>
+      </Subject>
+      <Audience>
+        <AudienceCodeType>01</AudienceCodeType>
+        <AudienceCodeValue>02</AudienceCodeValue>
+      </Audience>
+      <AudienceRange>
+        <AudienceRangeQualifier>17</AudienceRangeQualifier>
+        <AudienceRangePrecision>03</AudienceRangePrecision>
+        <AudienceRangeValue>3</AudienceRangeValue>
+        <AudienceRangePrecision>04</AudienceRangePrecision>
+        <AudienceRangeValue>5</AudienceRangeValue>
+      </AudienceRange>
+    </DescriptiveDetail>
+    <CollateralDetail>
+      <TextContent>
+        <TextType>03</TextType>
+        <ContentAudience>00</ContentAudience>
+        <Text textformat="02" language="dut"><![CDATA[Een fijn kartonboekje met prachtige illustraties en eenvoudige tekst. Druk op de knop en speciaal gearrangeerde muziek van Saint-Sa ns klinkt.]]></Text>
+      </TextContent>
+      <SupportingResource>
+        <ResourceContentType>01</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1156213&amp;cat=default&amp;size=usborneweb&amp;id=39679</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250403</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1156238&amp;cat=spread-1&amp;size=large&amp;id=39679</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250403</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1156244&amp;cat=spread-2&amp;size=large&amp;id=39679</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250403</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1156250&amp;cat=spread-3&amp;size=large&amp;id=39679</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250403</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1156256&amp;cat=spread-4&amp;size=large&amp;id=39679</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250403</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+    </CollateralDetail>
+    <PublishingDetail>
+      <Imprint>
+        <ImprintIdentifier>
+          <ImprintIDType>01</ImprintIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1017</IDValue>
+        </ImprintIdentifier>
+        <ImprintName>Uitgeverij Usborne</ImprintName>
+      </Imprint>
+      <Publisher>
+        <PublishingRole>01</PublishingRole>
+        <PublisherIdentifier>
+          <PublisherIDType>01</PublisherIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1006</IDValue>
+        </PublisherIdentifier>
+        <PublisherName>Usborne Publishing</PublisherName>
+      </Publisher>
+      <CityOfPublication>London</CityOfPublication>
+      <CountryOfPublication>GB</CountryOfPublication>
+      <ProductContact>
+        <ProductContactRole>10</ProductContactRole>
+        <ProductContactName>Standaard Uitgeverij</ProductContactName>
+        <EmailAddress>www.standaarduitgeverij.be</EmailAddress>
+      </ProductContact>
+      <PublishingStatus>04</PublishingStatus>
+      <PublishingDate>
+        <PublishingDateRole>01</PublishingDateRole>
+        <Date dateformat="00">20260203</Date>
+      </PublishingDate>
+      <PublishingDate>
+        <PublishingDateRole>13</PublishingDateRole>
+        <Date dateformat="00">20240117</Date>
+      </PublishingDate>
+      <SalesRights>
+        <SalesRightsType>01</SalesRightsType>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UY UZ VA VC VE VG VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </SalesRights>
+      <SalesRights>
+        <SalesRightsType>03</SalesRightsType>
+        <Territory>
+          <CountriesIncluded>AS GU MP PR UM US VI</CountriesIncluded>
+        </Territory>
+      </SalesRights>
+      <ROWSalesRightsType>00</ROWSalesRightsType>
+    </PublishingDetail>
+    <ProductSupply>
+      <Market>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UY UZ VA VC VE VG VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </Market>
+      <SupplyDetail>
+        <Supplier>
+          <SupplierRole>13</SupplierRole>
+          <SupplierName>Standaard</SupplierName>
+        </Supplier>
+        <ProductAvailability>20</ProductAvailability>
+        <Price>
+          <PriceType>01</PriceType>
+          <PriceAmount>15.59</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>R</TaxRateCode>
+            <TaxRatePercent>9</TaxRatePercent>
+            <TaxableAmount>15.59</TaxableAmount>
+            <TaxAmount>1.40</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260201</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+        <Price>
+          <PriceType>02</PriceType>
+          <PriceAmount>16.99</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>R</TaxRateCode>
+            <TaxRatePercent>9</TaxRatePercent>
+            <TaxableAmount>15.59</TaxableAmount>
+            <TaxAmount>1.40</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260201</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+      </SupplyDetail>
+    </ProductSupply>
+  </Product>
+  <Product>
+    <RecordReference>UsbornePublishing40262</RecordReference>
+    <NotificationType>03</NotificationType>
+    <RecordSourceType>01</RecordSourceType>
+    <RecordSourceName>Usborne Publishing</RecordSourceName>
+    <ProductIdentifier>
+      <ProductIDType>01</ProductIDType>
+      <IDTypeName>Virtusales Biblio ID</IDTypeName>
+      <IDValue>40262</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>02</ProductIDType>
+      <IDValue>183606974X</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>03</ProductIDType>
+      <IDValue>9781836069744</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>15</ProductIDType>
+      <IDValue>9781836069744</IDValue>
+    </ProductIdentifier>
+    <DescriptiveDetail>
+      <ProductComposition>00</ProductComposition>
+      <ProductForm>BH</ProductForm>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>282</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>11.102362</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>222</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>8.740157</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>13.5</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>0.531496</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>08</MeasureType>
+        <Measurement>540</Measurement>
+        <MeasureUnitCode>gr</MeasureUnitCode>
+      </Measure>
+      <ProductClassification>
+        <ProductClassificationType>03</ProductClassificationType>
+        <ProductClassificationCode>4903000000</ProductClassificationCode>
+        <Percent>100.000</Percent>
+      </ProductClassification>
+      <Collection>
+        <CollectionType>10</CollectionType>
+        <CollectionIdentifier>
+          <CollectionIDType>01</CollectionIDType>
+          <IDTypeName>Virtusales Biblio Group Code</IDTypeName>
+          <IDValue>Achter het flapje</IDValue>
+        </CollectionIdentifier>
+        <TitleDetail>
+          <TitleType>01</TitleType>
+          <TitleElement>
+            <TitleElementLevel>02</TitleElementLevel>
+            <TitleText>Achter het flapje</TitleText>
+          </TitleElement>
+        </TitleDetail>
+      </Collection>
+      <TitleDetail>
+        <TitleType>01</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <NoPrefix />
+          <TitleWithoutPrefix>Vragen en antwoorden over families</TitleWithoutPrefix>
+        </TitleElement>
+      </TitleDetail>
+      <Contributor>
+        <SequenceNumber>1</SequenceNumber>
+        <ContributorRole>A01</ContributorRole>
+        <PersonName>Katie Daynes</PersonName>
+        <PersonNameInverted>Daynes, Katie</PersonNameInverted>
+        <NamesBeforeKey>Katie</NamesBeforeKey>
+        <KeyNames>Daynes</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>2</SequenceNumber>
+        <ContributorRole>A01</ContributorRole>
+        <PersonName>Lara Bryan</PersonName>
+        <PersonNameInverted>Bryan, Lara</PersonNameInverted>
+        <NamesBeforeKey>Lara</NamesBeforeKey>
+        <KeyNames>Bryan</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>3</SequenceNumber>
+        <ContributorRole>A12</ContributorRole>
+        <PersonName>Isobel Lundie</PersonName>
+        <PersonNameInverted>Lundie, Isobel</PersonNameInverted>
+        <NamesBeforeKey>Isobel</NamesBeforeKey>
+        <KeyNames>Lundie</KeyNames>
+        <ProfessionalAffiliation>
+          <ProfessionalPosition>Illustrator</ProfessionalPosition>
+        </ProfessionalAffiliation>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>4</SequenceNumber>
+        <ContributorRole>B06</ContributorRole>
+        <PersonName>Els Peeters</PersonName>
+        <PersonNameInverted>Peeters, Els</PersonNameInverted>
+        <NamesBeforeKey>Els</NamesBeforeKey>
+        <KeyNames>Peeters</KeyNames>
+      </Contributor>
+      <ContributorStatement>Illustrated by Isobel Lundie</ContributorStatement>
+      <NoEdition />
+      <Language>
+        <LanguageRole>01</LanguageRole>
+        <LanguageCode>dut</LanguageCode>
+      </Language>
+      <Language>
+        <LanguageRole>02</LanguageRole>
+        <LanguageCode>eng</LanguageCode>
+      </Language>
+      <Extent>
+        <ExtentType>00</ExtentType>
+        <ExtentValue>14</ExtentValue>
+        <ExtentUnit>03</ExtentUnit>
+      </Extent>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF019000</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Family / General (see also headings under Social Topics)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF021050</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Games &amp; Activities / Questions &amp; Answers</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>32</SubjectSchemeIdentifier>
+        <SubjectCode>210</SubjectCode>
+        <SubjectHeadingText>210 - Non-fictie kinderboeken (&lt; 12 jaar)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>32</SubjectSchemeIdentifier>
+        <SubjectCode>218</SubjectCode>
+        <SubjectHeadingText>218 - Mens en maatschappij (&lt; 12 jaar)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YXF</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s / Teenage personal and social topics: Families and family members</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YBG</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s interactive and activity books and kits</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>98</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>5AF</SubjectCode>
+        <SubjectHeadingText>Interest age: from c 5 years</SubjectHeadingText>
+      </Subject>
+      <Audience>
+        <AudienceCodeType>01</AudienceCodeType>
+        <AudienceCodeValue>02</AudienceCodeValue>
+      </Audience>
+      <AudienceRange>
+        <AudienceRangeQualifier>17</AudienceRangeQualifier>
+        <AudienceRangePrecision>03</AudienceRangePrecision>
+        <AudienceRangeValue>5</AudienceRangeValue>
+      </AudienceRange>
+    </DescriptiveDetail>
+    <CollateralDetail>
+      <TextContent>
+        <TextType>03</TextType>
+        <ContentAudience>00</ContentAudience>
+        <Text textformat="02" language="dut"><![CDATA[Is er in elk gezin wel eens ruzie? Kun je twee stambomen hebben? En wat is een achterneef of achternicht? Til de flapjes op om de antwoorden te ontdekken op deze en vele andere vragen. De lieflijke illustraties brengen de onderwerpen met humor en warmte tot leven. Ontdek wat jou uniek maakt, volg een familie door de tijd en leer wat het voor verschillende mensen betekent om een gezin te zijn.]]></Text>
+      </TextContent>
+      <SupportingResource>
+        <ResourceContentType>02</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1207926&amp;cat=backcover&amp;size=web&amp;id=40262</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250806</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>01</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1207912&amp;cat=default&amp;size=usborneweb&amp;id=40262</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250806</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1204862&amp;cat=spread-3&amp;size=large&amp;id=40262</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250730</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1204872&amp;cat=spread-4&amp;size=large&amp;id=40262</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250730</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1204881&amp;cat=spread-5&amp;size=large&amp;id=40262</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250730</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+    </CollateralDetail>
+    <PublishingDetail>
+      <Imprint>
+        <ImprintIdentifier>
+          <ImprintIDType>01</ImprintIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1017</IDValue>
+        </ImprintIdentifier>
+        <ImprintName>Uitgeverij Usborne</ImprintName>
+      </Imprint>
+      <Publisher>
+        <PublishingRole>01</PublishingRole>
+        <PublisherIdentifier>
+          <PublisherIDType>01</PublisherIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1006</IDValue>
+        </PublisherIdentifier>
+        <PublisherName>Usborne Publishing</PublisherName>
+      </Publisher>
+      <CityOfPublication>London</CityOfPublication>
+      <CountryOfPublication>GB</CountryOfPublication>
+      <ProductContact>
+        <ProductContactRole>10</ProductContactRole>
+        <ProductContactName>Standaard Uitgeverij</ProductContactName>
+        <EmailAddress>www.standaarduitgeverij.be</EmailAddress>
+      </ProductContact>
+      <PublishingStatus>04</PublishingStatus>
+      <PublishingDate>
+        <PublishingDateRole>01</PublishingDateRole>
+        <Date dateformat="00">20260203</Date>
+      </PublishingDate>
+      <SalesRights>
+        <SalesRightsType>01</SalesRightsType>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </SalesRights>
+      <ROWSalesRightsType>00</ROWSalesRightsType>
+    </PublishingDetail>
+    <ProductSupply>
+      <Market>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </Market>
+      <SupplyDetail>
+        <Supplier>
+          <SupplierRole>13</SupplierRole>
+          <SupplierName>Standaard</SupplierName>
+        </Supplier>
+        <ProductAvailability>20</ProductAvailability>
+        <Price>
+          <PriceType>01</PriceType>
+          <PriceAmount>13.30</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>R</TaxRateCode>
+            <TaxRatePercent>9</TaxRatePercent>
+            <TaxableAmount>13.30</TaxableAmount>
+            <TaxAmount>1.20</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260201</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+        <Price>
+          <PriceType>02</PriceType>
+          <PriceAmount>14.50</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>R</TaxRateCode>
+            <TaxRatePercent>9</TaxRatePercent>
+            <TaxableAmount>13.30</TaxableAmount>
+            <TaxAmount>1.20</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260201</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+      </SupplyDetail>
+    </ProductSupply>
+  </Product>
+  <Product>
+    <RecordReference>UsbornePublishing40105</RecordReference>
+    <NotificationType>03</NotificationType>
+    <RecordSourceType>01</RecordSourceType>
+    <RecordSourceName>Usborne Publishing</RecordSourceName>
+    <ProductIdentifier>
+      <ProductIDType>01</ProductIDType>
+      <IDTypeName>Virtusales Biblio ID</IDTypeName>
+      <IDValue>40105</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>02</ProductIDType>
+      <IDValue>1836069626</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>03</ProductIDType>
+      <IDValue>9781836069621</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>15</ProductIDType>
+      <IDValue>9781836069621</IDValue>
+    </ProductIdentifier>
+    <Barcode>
+      <BarcodeType>00</BarcodeType>
+      <PositionOnProduct>00</PositionOnProduct>
+    </Barcode>
+    <DescriptiveDetail>
+      <ProductComposition>00</ProductComposition>
+      <ProductForm>BB</ProductForm>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>225</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>8.858268</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>150</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>5.905512</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <ProductClassification>
+        <ProductClassificationType>03</ProductClassificationType>
+        <ProductClassificationCode>4903000000</ProductClassificationCode>
+        <Percent>100.000</Percent>
+      </ProductClassification>
+      <NoCollection />
+      <TitleDetail>
+        <TitleType>01</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <NoPrefix />
+          <TitleWithoutPrefix>Wat gebeurt er met me? Voor jongens</TitleWithoutPrefix>
+        </TitleElement>
+      </TitleDetail>
+      <Contributor>
+        <SequenceNumber>1</SequenceNumber>
+        <ContributorRole>A12</ContributorRole>
+        <PersonName>Miguel Angel S&#225;nchez</PersonName>
+        <PersonNameInverted>S&#225;nchez, Miguel Angel</PersonNameInverted>
+        <TitlesBeforeNames>Sr</TitlesBeforeNames>
+        <NamesBeforeKey>Miguel Angel</NamesBeforeKey>
+        <KeyNames>S&#225;nchez</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>2</SequenceNumber>
+        <ContributorRole>A38</ContributorRole>
+        <PersonName>Sue Meredith</PersonName>
+        <PersonNameInverted>Meredith, Sue</PersonNameInverted>
+        <NamesBeforeKey>Sue</NamesBeforeKey>
+        <KeyNames>Meredith</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>3</SequenceNumber>
+        <ContributorRole>A01</ContributorRole>
+        <PersonName>Alex Frith</PersonName>
+        <PersonNameInverted>Frith, Alex</PersonNameInverted>
+        <NamesBeforeKey>Alex</NamesBeforeKey>
+        <KeyNames>Frith</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>4</SequenceNumber>
+        <ContributorRole>A01</ContributorRole>
+        <PersonName>Micaela Tapsell</PersonName>
+        <PersonNameInverted>Tapsell, Micaela</PersonNameInverted>
+        <NamesBeforeKey>Micaela</NamesBeforeKey>
+        <KeyNames>Tapsell</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>5</SequenceNumber>
+        <ContributorRole>B06</ContributorRole>
+        <PersonName>Els Peeters</PersonName>
+        <PersonNameInverted>Peeters, Els</PersonNameInverted>
+        <NamesBeforeKey>Els</NamesBeforeKey>
+        <KeyNames>Peeters</KeyNames>
+      </Contributor>
+      <ContributorStatement>Illustrated by Miguel Angel S&#225;nchez</ContributorStatement>
+      <NoEdition />
+      <Language>
+        <LanguageRole>01</LanguageRole>
+        <LanguageCode>dut</LanguageCode>
+      </Language>
+      <Language>
+        <LanguageRole>02</LanguageRole>
+        <LanguageCode>eng</LanguageCode>
+      </Language>
+      <Extent>
+        <ExtentType>00</ExtentType>
+        <ExtentValue>64</ExtentValue>
+        <ExtentUnit>03</ExtentUnit>
+      </Extent>
+      <Extent>
+        <ExtentType>02</ExtentType>
+        <ExtentValue>13000</ExtentValue>
+        <ExtentUnit>02</ExtentUnit>
+      </Extent>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF024150</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Health &amp; Daily Living / Puberty</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF053320</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Social Topics / Consent &amp; Boundaries</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>YAN009000</SubjectCode>
+        <SubjectHeadingText>YOUNG ADULT NONFICTION / Boys &amp; Men</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>YAN024050</SubjectCode>
+        <SubjectHeadingText>YOUNG ADULT NONFICTION / Maturing</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>YAN024080</SubjectCode>
+        <SubjectHeadingText>YOUNG ADULT NONFICTION / Health &amp; Daily Living / Sexuality &amp; Pregnancy</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>32</SubjectSchemeIdentifier>
+        <SubjectCode>226</SubjectCode>
+        <SubjectHeadingText>226 - Seksualiteit/voorlichting (&lt; 12 jaar)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>32</SubjectSchemeIdentifier>
+        <SubjectCode>255</SubjectCode>
+        <SubjectHeadingText>255 - Seksualiteit/voorlichting (&gt; 12 jaar)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YXAX</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s / Teenage personal and social topics: Sex education and the facts of life</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YXW</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s / Teenage personal and social topics: First / new experiences and growing up / coming of age</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>98</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>5AL</SubjectCode>
+        <SubjectHeadingText>Interest age: from c 10 years</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>98</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>5LF</SubjectCode>
+        <SubjectHeadingText>Relating to adolescence / teenage years</SubjectHeadingText>
+      </Subject>
+      <Audience>
+        <AudienceCodeType>01</AudienceCodeType>
+        <AudienceCodeValue>02</AudienceCodeValue>
+      </Audience>
+      <AudienceRange>
+        <AudienceRangeQualifier>17</AudienceRangeQualifier>
+        <AudienceRangePrecision>03</AudienceRangePrecision>
+        <AudienceRangeValue>10</AudienceRangeValue>
+        <AudienceRangePrecision>04</AudienceRangePrecision>
+        <AudienceRangeValue>13</AudienceRangeValue>
+      </AudienceRange>
+    </DescriptiveDetail>
+    <CollateralDetail>
+      <TextContent>
+        <TextType>03</TextType>
+        <ContentAudience>00</ContentAudience>
+        <Text textformat="02" language="dut"><![CDATA[<p>Geschreven voor alle jongens, legt dit boek de puberteit uit op een duidelijke, vriendelijke en toegankelijke manier, met grappige illustraties en diagrammen. Het boek is bedoeld om jongens gerust te stellen dat de veranderingen die ze doormaken normaal zijn, en behandelt zowel lichamelijke veranderingen als nieuwe emoties, stemmingswisselingen en vragen over identiteit en seksualiteit die bij het opgroeien horen. Ook biedt het steun bij de emotionele uitdagingen van opgroeien en het leren omgaan met meer zelfstandigheid en verantwoordelijkheid.<br><br>De schrijfstijl, illustraties en mate van details zijn afgestemd op jongens vanaf ongeveer tien jaar, die net aan het begin van hun puberteit staan.<br><br>Onderwerpen die aan bod komen: <br>- Lichamelijke veranderingen zoals groei, haargroei en andere veranderingen van het lichaam<br>- Veranderingen die bij verschillende lichamen horen, erecties en andere seksuele ontwikkeling<br>- Seks, seksualiteit, genderidentiteit, liefde, relaties en vriendschappen<br>- Hormonen, emotionele veranderingen en manieren om daarmee om te gaan<br>- Voor jezelf zorgen, veilig blijven en gezond blijven</p>]]></Text>
+      </TextContent>
+      <SupportingResource>
+        <ResourceContentType>02</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1235382&amp;cat=backcover&amp;size=web&amp;id=40105</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250924</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>01</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1235369&amp;cat=default&amp;size=usborneweb&amp;id=40105</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250924</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1235390&amp;cat=spread-1&amp;size=large&amp;id=40105</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250924</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1235400&amp;cat=spread-2&amp;size=large&amp;id=40105</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250924</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1235409&amp;cat=spread-3&amp;size=large&amp;id=40105</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250924</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1235418&amp;cat=spread-4&amp;size=large&amp;id=40105</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250924</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1235427&amp;cat=spread-5&amp;size=large&amp;id=40105</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250924</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+    </CollateralDetail>
+    <PublishingDetail>
+      <Imprint>
+        <ImprintIdentifier>
+          <ImprintIDType>01</ImprintIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1017</IDValue>
+        </ImprintIdentifier>
+        <ImprintName>Uitgeverij Usborne</ImprintName>
+      </Imprint>
+      <Publisher>
+        <PublishingRole>01</PublishingRole>
+        <PublisherIdentifier>
+          <PublisherIDType>01</PublisherIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1006</IDValue>
+        </PublisherIdentifier>
+        <PublisherName>Usborne Publishing</PublisherName>
+      </Publisher>
+      <CityOfPublication>London</CityOfPublication>
+      <CountryOfPublication>GB</CountryOfPublication>
+      <ProductContact>
+        <ProductContactRole>10</ProductContactRole>
+        <ProductContactName>Standaard Uitgeverij</ProductContactName>
+        <EmailAddress>www.standaarduitgeverij.be</EmailAddress>
+      </ProductContact>
+      <PublishingStatus>04</PublishingStatus>
+      <PublishingDate>
+        <PublishingDateRole>01</PublishingDateRole>
+        <Date dateformat="00">20260201</Date>
+      </PublishingDate>
+      <SalesRights>
+        <SalesRightsType>01</SalesRightsType>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </SalesRights>
+      <ROWSalesRightsType>00</ROWSalesRightsType>
+    </PublishingDetail>
+    <ProductSupply>
+      <Market>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </Market>
+      <SupplyDetail>
+        <Supplier>
+          <SupplierRole>13</SupplierRole>
+          <SupplierName>Standaard</SupplierName>
+        </Supplier>
+        <ProductAvailability>20</ProductAvailability>
+        <Price>
+          <PriceType>01</PriceType>
+          <PriceAmount>13.75</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>R</TaxRateCode>
+            <TaxRatePercent>9</TaxRatePercent>
+            <TaxableAmount>13.75</TaxableAmount>
+            <TaxAmount>1.24</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260201</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+        <Price>
+          <PriceType>02</PriceType>
+          <PriceAmount>14.99</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>R</TaxRateCode>
+            <TaxRatePercent>9</TaxRatePercent>
+            <TaxableAmount>13.75</TaxableAmount>
+            <TaxAmount>1.24</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260201</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+      </SupplyDetail>
+    </ProductSupply>
+  </Product>
+  <Product>
+    <RecordReference>UsbornePublishing39622</RecordReference>
+    <NotificationType>03</NotificationType>
+    <RecordSourceType>01</RecordSourceType>
+    <RecordSourceName>Usborne Publishing</RecordSourceName>
+    <ProductIdentifier>
+      <ProductIDType>01</ProductIDType>
+      <IDTypeName>Virtusales Biblio ID</IDTypeName>
+      <IDValue>39622</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>02</ProductIDType>
+      <IDValue>1836067267</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>03</ProductIDType>
+      <IDValue>9781836067269</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>15</ProductIDType>
+      <IDValue>9781836067269</IDValue>
+    </ProductIdentifier>
+    <Barcode>
+      <BarcodeType>00</BarcodeType>
+      <PositionOnProduct>00</PositionOnProduct>
+    </Barcode>
+    <DescriptiveDetail>
+      <ProductComposition>00</ProductComposition>
+      <ProductForm>BC</ProductForm>
+      <ProductFormDetail>B310</ProductFormDetail>
+      <ProductFormFeature>
+        <ProductFormFeatureType>13</ProductFormFeatureType>
+        <ProductFormFeatureValue>01</ProductFormFeatureValue>
+      </ProductFormFeature>
+      <ProductFormDescription>Sewn</ProductFormDescription>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>249.7</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>9.830709</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>217.8</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>8.574803</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>11.2</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>0.440945</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>08</MeasureType>
+        <Measurement>500</Measurement>
+        <MeasureUnitCode>gr</MeasureUnitCode>
+      </Measure>
+      <ProductClassification>
+        <ProductClassificationType>03</ProductClassificationType>
+        <ProductClassificationCode>4903000000</ProductClassificationCode>
+        <Percent>100.000</Percent>
+      </ProductClassification>
+      <Collection>
+        <CollectionType>10</CollectionType>
+        <TitleDetail>
+          <TitleType>01</TitleType>
+          <TitleElement>
+            <TitleElementLevel>02</TitleElementLevel>
+            <TitleText>Stap voor stap</TitleText>
+          </TitleElement>
+        </TitleDetail>
+      </Collection>
+      <TitleDetail>
+        <TitleType>01</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <NoPrefix />
+          <TitleWithoutPrefix>Tekenboek</TitleWithoutPrefix>
+        </TitleElement>
+      </TitleDetail>
+      <Contributor>
+        <SequenceNumber>1</SequenceNumber>
+        <ContributorRole>A01</ContributorRole>
+        <PersonName>Fiona Watt</PersonName>
+        <PersonNameInverted>Watt, Fiona</PersonNameInverted>
+        <NamesBeforeKey>Fiona</NamesBeforeKey>
+        <KeyNames>Watt</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>2</SequenceNumber>
+        <ContributorRole>A12</ContributorRole>
+        <PersonName>Candice Whatmore</PersonName>
+        <PersonNameInverted>Whatmore, Candice</PersonNameInverted>
+        <NamesBeforeKey>Candice</NamesBeforeKey>
+        <KeyNames>Whatmore</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>3</SequenceNumber>
+        <ContributorRole>B06</ContributorRole>
+        <PersonName>Els Peeters</PersonName>
+        <PersonNameInverted>Peeters, Els</PersonNameInverted>
+        <NamesBeforeKey>Els</NamesBeforeKey>
+        <KeyNames>Peeters</KeyNames>
+      </Contributor>
+      <ContributorStatement>Fiona Watt</ContributorStatement>
+      <NoEdition />
+      <Language>
+        <LanguageRole>01</LanguageRole>
+        <LanguageCode>dut</LanguageCode>
+      </Language>
+      <Language>
+        <LanguageRole>02</LanguageRole>
+        <LanguageCode>eng</LanguageCode>
+      </Language>
+      <Extent>
+        <ExtentType>00</ExtentType>
+        <ExtentValue>96</ExtentValue>
+        <ExtentUnit>03</ExtentUnit>
+      </Extent>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF006020</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Art / Drawing</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF006070</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Art / Techniques</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF001000</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Activity Books / General</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF006000</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Art / General</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF015000</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Crafts &amp; Hobbies</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>32</SubjectSchemeIdentifier>
+        <SubjectCode>228</SubjectCode>
+        <SubjectHeadingText>228 - Speel- en leerboeken (&lt; 12 jaar)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YBG</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s interactive and activity books and kits</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YPAB</SubjectCode>
+        <SubjectHeadingText>Educational: Art and design</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>98</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>5AD</SubjectCode>
+        <SubjectHeadingText>Interest age: from c 4 years</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>97</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>4TY</SubjectCode>
+        <SubjectHeadingText>For home learning / Self-study / autonomous learning</SubjectHeadingText>
+      </Subject>
+      <Audience>
+        <AudienceCodeType>01</AudienceCodeType>
+        <AudienceCodeValue>02</AudienceCodeValue>
+      </Audience>
+      <AudienceRange>
+        <AudienceRangeQualifier>17</AudienceRangeQualifier>
+        <AudienceRangePrecision>03</AudienceRangePrecision>
+        <AudienceRangeValue>4</AudienceRangeValue>
+        <AudienceRangePrecision>04</AudienceRangePrecision>
+        <AudienceRangeValue>6</AudienceRangeValue>
+      </AudienceRange>
+    </DescriptiveDetail>
+    <CollateralDetail>
+      <TextContent>
+        <TextType>03</TextType>
+        <ContentAudience>00</ContentAudience>
+        <Text textformat="02" language="dut"><![CDATA[Van raketten tot robots, van apen tot monsters en nog veel meer: ontdek hoe je alles kunt tekenen wat je ooit hebt gewild door de eenvoudige stapsgewijze instructies in dit inspirerende tekenboek te volgen.]]></Text>
+      </TextContent>
+      <SupportingResource>
+        <ResourceContentType>01</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1170064&amp;cat=default&amp;size=usborneweb&amp;id=39622</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250528</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1170084&amp;cat=spread-1&amp;size=large&amp;id=39622</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250528</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1181226&amp;cat=spread-13&amp;size=large&amp;id=39622</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250624</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1181234&amp;cat=spread-14&amp;size=large&amp;id=39622</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250624</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1181242&amp;cat=spread-15&amp;size=large&amp;id=39622</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250624</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+    </CollateralDetail>
+    <PublishingDetail>
+      <Imprint>
+        <ImprintIdentifier>
+          <ImprintIDType>01</ImprintIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1017</IDValue>
+        </ImprintIdentifier>
+        <ImprintName>Uitgeverij Usborne</ImprintName>
+      </Imprint>
+      <Publisher>
+        <PublishingRole>01</PublishingRole>
+        <PublisherIdentifier>
+          <PublisherIDType>01</PublisherIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1006</IDValue>
+        </PublisherIdentifier>
+        <PublisherName>Usborne Publishing</PublisherName>
+      </Publisher>
+      <CityOfPublication>London</CityOfPublication>
+      <CountryOfPublication>GB</CountryOfPublication>
+      <ProductContact>
+        <ProductContactRole>10</ProductContactRole>
+        <ProductContactName>Standaard Uitgeverij</ProductContactName>
+        <EmailAddress>www.standaarduitgeverij.be</EmailAddress>
+      </ProductContact>
+      <PublishingStatus>04</PublishingStatus>
+      <PublishingDate>
+        <PublishingDateRole>01</PublishingDateRole>
+        <Date dateformat="00">20260101</Date>
+      </PublishingDate>
+      <SalesRights>
+        <SalesRightsType>01</SalesRightsType>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UY UZ VA VC VE VG VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </SalesRights>
+      <SalesRights>
+        <SalesRightsType>03</SalesRightsType>
+        <Territory>
+          <CountriesIncluded>AS CA GU MP PR UM US VI</CountriesIncluded>
+        </Territory>
+      </SalesRights>
+      <ROWSalesRightsType>00</ROWSalesRightsType>
+    </PublishingDetail>
+    <ProductSupply>
+      <Market>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UY UZ VA VC VE VG VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </Market>
+      <SupplyDetail>
+        <Supplier>
+          <SupplierRole>13</SupplierRole>
+          <SupplierName>Standaard</SupplierName>
+        </Supplier>
+        <ProductAvailability>20</ProductAvailability>
+        <Price>
+          <PriceType>01</PriceType>
+          <PriceAmount>10.08</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>R</TaxRateCode>
+            <TaxRatePercent>9</TaxRatePercent>
+            <TaxableAmount>10.08</TaxableAmount>
+            <TaxAmount>0.91</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260101</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+        <Price>
+          <PriceType>02</PriceType>
+          <PriceAmount>10.99</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>R</TaxRateCode>
+            <TaxRatePercent>9</TaxRatePercent>
+            <TaxableAmount>10.08</TaxableAmount>
+            <TaxAmount>0.91</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260101</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+      </SupplyDetail>
+    </ProductSupply>
+  </Product>
+  <Product>
+    <RecordReference>UsbornePublishing39721</RecordReference>
+    <NotificationType>03</NotificationType>
+    <RecordSourceType>01</RecordSourceType>
+    <RecordSourceName>Usborne Publishing</RecordSourceName>
+    <ProductIdentifier>
+      <ProductIDType>01</ProductIDType>
+      <IDTypeName>Virtusales Biblio ID</IDTypeName>
+      <IDValue>39721</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>02</ProductIDType>
+      <IDValue>1836067542</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>03</ProductIDType>
+      <IDValue>9781836067542</IDValue>
+    </ProductIdentifier>
+    <ProductIdentifier>
+      <ProductIDType>15</ProductIDType>
+      <IDValue>9781836067542</IDValue>
+    </ProductIdentifier>
+    <Barcode>
+      <BarcodeType>00</BarcodeType>
+      <PositionOnProduct>00</PositionOnProduct>
+    </Barcode>
+    <DescriptiveDetail>
+      <ProductComposition>00</ProductComposition>
+      <ProductForm>BC</ProductForm>
+      <ProductFormDetail>B209</ProductFormDetail>
+      <ProductFormFeature>
+        <ProductFormFeatureType>13</ProductFormFeatureType>
+        <ProductFormFeatureValue>01</ProductFormFeatureValue>
+      </ProductFormFeature>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>276</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>01</MeasureType>
+        <Measurement>10.866142</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>216</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>02</MeasureType>
+        <Measurement>8.503937</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>3</Measurement>
+        <MeasureUnitCode>mm</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>03</MeasureType>
+        <Measurement>0.11811</Measurement>
+        <MeasureUnitCode>in</MeasureUnitCode>
+      </Measure>
+      <Measure>
+        <MeasureType>08</MeasureType>
+        <Measurement>190</Measurement>
+        <MeasureUnitCode>gr</MeasureUnitCode>
+      </Measure>
+      <Collection>
+        <CollectionType>10</CollectionType>
+        <TitleDetail>
+          <TitleType>01</TitleType>
+          <TitleElement>
+            <TitleElementLevel>02</TitleElementLevel>
+            <TitleText>Eerste stickerboek</TitleText>
+          </TitleElement>
+        </TitleDetail>
+      </Collection>
+      <TitleDetail>
+        <TitleType>01</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <NoPrefix />
+          <TitleWithoutPrefix>Aankleden</TitleWithoutPrefix>
+        </TitleElement>
+      </TitleDetail>
+      <Contributor>
+        <SequenceNumber>1</SequenceNumber>
+        <ContributorRole>A01</ContributorRole>
+        <PersonName>Jessica Greenwell</PersonName>
+        <PersonNameInverted>Greenwell, Jessica</PersonNameInverted>
+        <NamesBeforeKey>Jessica</NamesBeforeKey>
+        <KeyNames>Greenwell</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>2</SequenceNumber>
+        <ContributorRole>A12</ContributorRole>
+        <PersonName>Joanne Partis</PersonName>
+        <PersonNameInverted>Partis, Joanne</PersonNameInverted>
+        <NamesBeforeKey>Joanne</NamesBeforeKey>
+        <KeyNames>Partis</KeyNames>
+      </Contributor>
+      <Contributor>
+        <SequenceNumber>3</SequenceNumber>
+        <ContributorRole>B06</ContributorRole>
+        <PersonName>Els Peeters</PersonName>
+        <PersonNameInverted>Peeters, Els</PersonNameInverted>
+        <NamesBeforeKey>Els</NamesBeforeKey>
+        <KeyNames>Peeters</KeyNames>
+      </Contributor>
+      <ContributorStatement>Illustrated by Joanne Partis</ContributorStatement>
+      <NoEdition />
+      <Language>
+        <LanguageRole>01</LanguageRole>
+        <LanguageCode>dut</LanguageCode>
+      </Language>
+      <Language>
+        <LanguageRole>02</LanguageRole>
+        <LanguageCode>eng</LanguageCode>
+      </Language>
+      <Extent>
+        <ExtentType>00</ExtentType>
+        <ExtentValue>32</ExtentValue>
+        <ExtentUnit>03</ExtentUnit>
+      </Extent>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF001020</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Activity Books / Sticker</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>10</SubjectSchemeIdentifier>
+        <SubjectCode>JNF013110</SubjectCode>
+        <SubjectHeadingText>JUVENILE NONFICTION / Concepts / Body</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>32</SubjectSchemeIdentifier>
+        <SubjectCode>228</SubjectCode>
+        <SubjectHeadingText>228 - Speel- en leerboeken (&lt; 12 jaar)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <MainSubject />
+        <SubjectSchemeIdentifier>97</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>4Z-GB-ACF</SubjectCode>
+        <SubjectHeadingText>For National Curriculum Key Stage 1 (England and Wales)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>97</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>4Z-GB-NCA</SubjectCode>
+        <SubjectHeadingText>For National Curriculum Early Years / Foundation Stage (Northern Ireland)</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YBLM</SubjectCode>
+        <SubjectHeadingText>Early years: daily routine</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YBG</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s interactive and activity books and kits</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YXA</SubjectCode>
+        <SubjectHeadingText>Children&#8217;s / Teenage personal and social topics: Body and health</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>97</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>4TY</SubjectCode>
+        <SubjectHeadingText>For home learning / Self-study / autonomous learning</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>93</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>YBLN</SubjectCode>
+        <SubjectHeadingText>Early years: first experiences</SubjectHeadingText>
+      </Subject>
+      <Subject>
+        <SubjectSchemeIdentifier>98</SubjectSchemeIdentifier>
+        <SubjectSchemeVersion>1.5</SubjectSchemeVersion>
+        <SubjectCode>5AC</SubjectCode>
+        <SubjectHeadingText>Interest age: from c 3 years</SubjectHeadingText>
+      </Subject>
+      <Audience>
+        <AudienceCodeType>01</AudienceCodeType>
+        <AudienceCodeValue>02</AudienceCodeValue>
+      </Audience>
+      <AudienceRange>
+        <AudienceRangeQualifier>17</AudienceRangeQualifier>
+        <AudienceRangePrecision>03</AudienceRangePrecision>
+        <AudienceRangeValue>3</AudienceRangeValue>
+        <AudienceRangePrecision>04</AudienceRangePrecision>
+        <AudienceRangeValue>5</AudienceRangeValue>
+      </AudienceRange>
+    </DescriptiveDetail>
+    <CollateralDetail>
+      <TextContent>
+        <TextType>03</TextType>
+        <ContentAudience>00</ContentAudience>
+        <Text textformat="02" language="dut"><![CDATA[Dit boek laat kinderen kennismaken met het kiezen van kleding voor de dag, je passend kleden voor het weer en het seizoen, en helpt ze met zelfstandig aankleden - een belangrijke vaardigheid als ze naar school gaan. Stickerboeken zijn geweldig voor het ontwikkelen van essenti le fijne motoriek en het uitbreiden van de woordenschat. Met meer dan 150 stickers om toe te voegen aan de mooie illustraties.]]></Text>
+      </TextContent>
+      <SupportingResource>
+        <ResourceContentType>02</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1207036&amp;cat=backcover&amp;size=web&amp;id=39721</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250804</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>01</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1207016&amp;cat=default&amp;size=usborneweb&amp;id=39721</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250804</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1204293&amp;cat=spread-1&amp;size=large&amp;id=39721</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250730</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1204303&amp;cat=spread-2&amp;size=large&amp;id=39721</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250730</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+      <SupportingResource>
+        <ResourceContentType>15</ResourceContentType>
+        <ContentAudience>00</ContentAudience>
+        <ResourceMode>03</ResourceMode>
+        <ResourceVersion>
+          <ResourceForm>02</ResourceForm>
+          <ResourceLink>https://dam.bibliolive.com/usborne/getimage.aspx?class=books&amp;assetversionid=1204311&amp;cat=spread-3&amp;size=large&amp;id=39721</ResourceLink>
+          <ContentDate>
+            <ContentDateRole>17</ContentDateRole>
+            <Date dateformat="00">20250730</Date>
+          </ContentDate>
+        </ResourceVersion>
+      </SupportingResource>
+    </CollateralDetail>
+    <PublishingDetail>
+      <Imprint>
+        <ImprintIdentifier>
+          <ImprintIDType>01</ImprintIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1017</IDValue>
+        </ImprintIdentifier>
+        <ImprintName>Uitgeverij Usborne</ImprintName>
+      </Imprint>
+      <Publisher>
+        <PublishingRole>01</PublishingRole>
+        <PublisherIdentifier>
+          <PublisherIDType>01</PublisherIDType>
+          <IDTypeName>Virtusales Biblio ID</IDTypeName>
+          <IDValue>1006</IDValue>
+        </PublisherIdentifier>
+        <PublisherName>Usborne Publishing</PublisherName>
+      </Publisher>
+      <CityOfPublication>London</CityOfPublication>
+      <CountryOfPublication>GB</CountryOfPublication>
+      <ProductContact>
+        <ProductContactRole>10</ProductContactRole>
+        <ProductContactName>Standaard Uitgeverij</ProductContactName>
+        <EmailAddress>www.standaarduitgeverij.be</EmailAddress>
+      </ProductContact>
+      <PublishingStatus>04</PublishingStatus>
+      <PublishingDate>
+        <PublishingDateRole>01</PublishingDateRole>
+        <Date dateformat="00">20260101</Date>
+      </PublishingDate>
+      <SalesRights>
+        <SalesRightsType>01</SalesRightsType>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </SalesRights>
+      <ROWSalesRightsType>00</ROWSalesRightsType>
+    </PublishingDetail>
+    <ProductSupply>
+      <Market>
+        <Territory>
+          <CountriesIncluded>AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW</CountriesIncluded>
+        </Territory>
+      </Market>
+      <SupplyDetail>
+        <Supplier>
+          <SupplierRole>13</SupplierRole>
+          <SupplierName>Standaard</SupplierName>
+        </Supplier>
+        <ProductAvailability>20</ProductAvailability>
+        <Price>
+          <PriceType>01</PriceType>
+          <PriceAmount>7.80</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>R</TaxRateCode>
+            <TaxRatePercent>9</TaxRatePercent>
+            <TaxableAmount>7.80</TaxableAmount>
+            <TaxAmount>0.70</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260101</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+        <Price>
+          <PriceType>02</PriceType>
+          <PriceAmount>8.50</PriceAmount>
+          <Tax>
+            <TaxType>01</TaxType>
+            <TaxRateCode>R</TaxRateCode>
+            <TaxRatePercent>9</TaxRatePercent>
+            <TaxableAmount>7.80</TaxableAmount>
+            <TaxAmount>0.70</TaxAmount>
+          </Tax>
+          <CurrencyCode>EUR</CurrencyCode>
+          <PriceDate>
+            <PriceDateRole>14</PriceDateRole>
+            <Date dateformat="00">20260101</Date>
+          </PriceDate>
+          <PriceDate>
+            <PriceDateRole>15</PriceDateRole>
+            <Date dateformat="00">20991231</Date>
+          </PriceDate>
+        </Price>
+      </SupplyDetail>
+    </ProductSupply>
+  </Product>
+</ONIXMessage>
