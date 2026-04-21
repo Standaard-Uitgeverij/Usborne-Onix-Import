@@ -93,6 +93,7 @@
           <TitleElementLevel>01</TitleElementLevel>
           <NoPrefix />
           <TitleWithoutPrefix>Eenhoorns</TitleWithoutPrefix>
+          <TitleText>Eenhoorns</TitleText>
         </TitleElement>
       </TitleDetail>
       <Contributor>
@@ -548,6 +549,7 @@
           <TitleElementLevel>01</TitleElementLevel>
           <NoPrefix />
           <TitleWithoutPrefix>Rustig luisteren</TitleWithoutPrefix>
+          <TitleText>Rustig luisteren</TitleText>
         </TitleElement>
       </TitleDetail>
       <Contributor>
@@ -918,6 +920,7 @@
           <TitleElementLevel>01</TitleElementLevel>
           <NoPrefix />
           <TitleWithoutPrefix>Het carnaval der dieren</TitleWithoutPrefix>
+          <TitleText>Het carnaval der dieren</TitleText>
         </TitleElement>
       </TitleDetail>
       <Contributor>
@@ -1291,6 +1294,7 @@
           <TitleElementLevel>01</TitleElementLevel>
           <NoPrefix />
           <TitleWithoutPrefix>Vragen en antwoorden over families</TitleWithoutPrefix>
+          <TitleText>Vragen en antwoorden over families</TitleText>
         </TitleElement>
       </TitleDetail>
       <Contributor>
@@ -1620,6 +1624,7 @@
           <TitleElementLevel>01</TitleElementLevel>
           <NoPrefix />
           <TitleWithoutPrefix>Wat gebeurt er met me? Voor jongens</TitleWithoutPrefix>
+          <TitleText>Wat gebeurt er met me? Voor jongens</TitleText>
         </TitleElement>
       </TitleDetail>
       <Contributor>
@@ -2039,6 +2044,7 @@
           <TitleElementLevel>01</TitleElementLevel>
           <NoPrefix />
           <TitleWithoutPrefix>Tekenboek</TitleWithoutPrefix>
+          <TitleText>Tekenboek</TitleText>
         </TitleElement>
       </TitleDetail>
       <Contributor>
@@ -2405,6 +2411,7 @@
           <TitleElementLevel>01</TitleElementLevel>
           <NoPrefix />
           <TitleWithoutPrefix>Aankleden</TitleWithoutPrefix>
+          <TitleText>Aankleden</TitleText>
         </TitleElement>
       </TitleDetail>
       <Contributor>
