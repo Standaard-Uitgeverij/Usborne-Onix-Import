@@ -424,6 +424,10 @@
         </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
+          <DiscountCoded>
+            <DiscountCodeType>03</DiscountCodeType>
+            <DiscountCode>A</DiscountCode>
+          </DiscountCoded>
           <PriceAmount>12.99</PriceAmount>
           <Tax>
             <TaxType>01</TaxType>
@@ -806,6 +810,10 @@
         </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
+          <DiscountCoded>
+            <DiscountCodeType>03</DiscountCodeType>
+            <DiscountCode>A</DiscountCode>
+          </DiscountCoded>
           <PriceAmount>15.59</PriceAmount>
           <Tax>
             <TaxType>01</TaxType>
@@ -1200,6 +1208,10 @@
         </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
+          <DiscountCoded>
+            <DiscountCodeType>03</DiscountCodeType>
+            <DiscountCode>A</DiscountCode>
+          </DiscountCoded>
           <PriceAmount>15.59</PriceAmount>
           <Tax>
             <TaxType>01</TaxType>
@@ -1566,6 +1578,10 @@
         </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
+          <DiscountCoded>
+            <DiscountCodeType>03</DiscountCodeType>
+            <DiscountCode>A</DiscountCode>
+          </DiscountCoded>
           <PriceAmount>13.30</PriceAmount>
           <Tax>
             <TaxType>01</TaxType>
@@ -1959,6 +1975,10 @@
         </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
+          <DiscountCoded>
+            <DiscountCodeType>03</DiscountCodeType>
+            <DiscountCode>A</DiscountCode>
+          </DiscountCoded>
           <PriceAmount>13.75</PriceAmount>
           <Tax>
             <TaxType>01</TaxType>
@@ -2343,6 +2363,10 @@
         </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
+          <DiscountCoded>
+            <DiscountCodeType>03</DiscountCodeType>
+            <DiscountCode>A</DiscountCode>
+          </DiscountCoded>
           <PriceAmount>10.08</PriceAmount>
           <Tax>
             <TaxType>01</TaxType>
@@ -2724,6 +2748,10 @@
         </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
+          <DiscountCoded>
+            <DiscountCodeType>03</DiscountCodeType>
+            <DiscountCode>A</DiscountCode>
+          </DiscountCoded>
           <PriceAmount>7.80</PriceAmount>
           <Tax>
             <TaxType>01</TaxType>
