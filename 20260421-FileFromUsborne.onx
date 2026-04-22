@@ -96,6 +96,13 @@
           <TitleText>Eenhoorns</TitleText>
         </TitleElement>
       </TitleDetail>
+      <TitleDetail>
+        <TitleType>10</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <TitleText>ROBSON*EENHOORNS</TitleText>
+        </TitleElement>
+      </TitleDetail>
       <Contributor>
         <SequenceNumber>1</SequenceNumber>
         <ContributorRole>A01</ContributorRole>
@@ -552,6 +559,13 @@
           <TitleText>Rustig luisteren</TitleText>
         </TitleElement>
       </TitleDetail>
+      <TitleDetail>
+        <TitleType>10</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <TitleText>TAPLIN*RUSTIG LUISTEREN</TitleText>
+        </TitleElement>
+      </TitleDetail>
       <Contributor>
         <SequenceNumber>1</SequenceNumber>
         <ContributorRole>A01</ContributorRole>
@@ -921,6 +935,13 @@
           <NoPrefix />
           <TitleWithoutPrefix>Het carnaval der dieren</TitleWithoutPrefix>
           <TitleText>Het carnaval der dieren</TitleText>
+        </TitleElement>
+      </TitleDetail>
+      <TitleDetail>
+        <TitleType>10</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <TitleText>WATT*HET CARNAVAL DER DIEREN</TitleText>
         </TitleElement>
       </TitleDetail>
       <Contributor>
@@ -1297,6 +1318,13 @@
           <TitleText>Vragen en antwoorden over families</TitleText>
         </TitleElement>
       </TitleDetail>
+      <TitleDetail>
+        <TitleType>10</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <TitleText>DAYNES*VRAGEN EN ANTWOORDEN OVER FAMILIES</TitleText>
+        </TitleElement>
+      </TitleDetail>
       <Contributor>
         <SequenceNumber>1</SequenceNumber>
         <ContributorRole>A01</ContributorRole>
@@ -1625,6 +1653,13 @@
           <NoPrefix />
           <TitleWithoutPrefix>Wat gebeurt er met me? Voor jongens</TitleWithoutPrefix>
           <TitleText>Wat gebeurt er met me? Voor jongens</TitleText>
+        </TitleElement>
+      </TitleDetail>
+      <TitleDetail>
+        <TitleType>10</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <TitleText>ANGEL*WAT GEBEURT ER MET ME? VOOR JONGENS</TitleText>
         </TitleElement>
       </TitleDetail>
       <Contributor>
@@ -2039,6 +2074,13 @@
           <TitleText>Tekenboek</TitleText>
         </TitleElement>
       </TitleDetail>
+      <TitleDetail>
+        <TitleType>10</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <TitleText>WATT*TEKENBOEK</TitleText>
+        </TitleElement>
+      </TitleDetail>
       <Contributor>
         <SequenceNumber>1</SequenceNumber>
         <ContributorRole>A01</ContributorRole>
@@ -2404,6 +2446,13 @@
           <NoPrefix />
           <TitleWithoutPrefix>Aankleden</TitleWithoutPrefix>
           <TitleText>Aankleden</TitleText>
+        </TitleElement>
+      </TitleDetail>
+      <TitleDetail>
+        <TitleType>10</TitleType>
+        <TitleElement>
+          <TitleElementLevel>01</TitleElementLevel>
+          <TitleText>GREENWELL*AANKLEDEN</TitleText>
         </TitleElement>
       </TitleDetail>
       <Contributor>
