@@ -418,6 +418,10 @@
           <SupplierName>Standaard</SupplierName>
         </Supplier>
         <ProductAvailability>20</ProductAvailability>
+        <SupplyDate>
+          <SupplyDateRole>08</SupplyDateRole>
+          <Date dateformat="00">20260303</Date>
+        </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
           <PriceAmount>12.99</PriceAmount>
@@ -796,6 +800,10 @@
           <SupplierName>Standaard</SupplierName>
         </Supplier>
         <ProductAvailability>20</ProductAvailability>
+        <SupplyDate>
+          <SupplyDateRole>08</SupplyDateRole>
+          <Date dateformat="00">20260303</Date>
+        </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
           <PriceAmount>15.59</PriceAmount>
@@ -1186,6 +1194,10 @@
           <SupplierName>Standaard</SupplierName>
         </Supplier>
         <ProductAvailability>20</ProductAvailability>
+        <SupplyDate>
+          <SupplyDateRole>08</SupplyDateRole>
+          <Date dateformat="00">20260203</Date>
+        </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
           <PriceAmount>15.59</PriceAmount>
@@ -1548,6 +1560,10 @@
           <SupplierName>Standaard</SupplierName>
         </Supplier>
         <ProductAvailability>20</ProductAvailability>
+        <SupplyDate>
+          <SupplyDateRole>08</SupplyDateRole>
+          <Date dateformat="00">20260203</Date>
+        </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
           <PriceAmount>13.30</PriceAmount>
@@ -1937,6 +1953,10 @@
           <SupplierName>Standaard</SupplierName>
         </Supplier>
         <ProductAvailability>20</ProductAvailability>
+        <SupplyDate>
+          <SupplyDateRole>08</SupplyDateRole>
+          <Date dateformat="00">20260201</Date>
+        </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
           <PriceAmount>13.75</PriceAmount>
@@ -2317,6 +2337,10 @@
           <SupplierName>Standaard</SupplierName>
         </Supplier>
         <ProductAvailability>20</ProductAvailability>
+        <SupplyDate>
+          <SupplyDateRole>08</SupplyDateRole>
+          <Date dateformat="00">20260101</Date>
+        </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
           <PriceAmount>10.08</PriceAmount>
@@ -2694,6 +2718,10 @@
           <SupplierName>Standaard</SupplierName>
         </Supplier>
         <ProductAvailability>20</ProductAvailability>
+        <SupplyDate>
+          <SupplyDateRole>08</SupplyDateRole>
+          <Date dateformat="00">20260101</Date>
+        </SupplyDate>
         <Price>
           <PriceType>01</PriceType>
           <PriceAmount>7.80</PriceAmount>
