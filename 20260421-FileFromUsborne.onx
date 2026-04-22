@@ -417,7 +417,7 @@
           <SupplierRole>13</SupplierRole>
           <SupplierName>Standaard</SupplierName>
         </Supplier>
-        <ProductAvailability>20</ProductAvailability>
+        <ProductAvailability>21</ProductAvailability>
         <SupplyDate>
           <SupplyDateRole>08</SupplyDateRole>
           <Date dateformat="00">20260303</Date>
@@ -799,7 +799,7 @@
           <SupplierRole>13</SupplierRole>
           <SupplierName>Standaard</SupplierName>
         </Supplier>
-        <ProductAvailability>20</ProductAvailability>
+        <ProductAvailability>21</ProductAvailability>
         <SupplyDate>
           <SupplyDateRole>08</SupplyDateRole>
           <Date dateformat="00">20260303</Date>
@@ -1193,7 +1193,7 @@
           <SupplierRole>13</SupplierRole>
           <SupplierName>Standaard</SupplierName>
         </Supplier>
-        <ProductAvailability>20</ProductAvailability>
+        <ProductAvailability>21</ProductAvailability>
         <SupplyDate>
           <SupplyDateRole>08</SupplyDateRole>
           <Date dateformat="00">20260203</Date>
@@ -1559,7 +1559,7 @@
           <SupplierRole>13</SupplierRole>
           <SupplierName>Standaard</SupplierName>
         </Supplier>
-        <ProductAvailability>20</ProductAvailability>
+        <ProductAvailability>21</ProductAvailability>
         <SupplyDate>
           <SupplyDateRole>08</SupplyDateRole>
           <Date dateformat="00">20260203</Date>
@@ -1952,7 +1952,7 @@
           <SupplierRole>13</SupplierRole>
           <SupplierName>Standaard</SupplierName>
         </Supplier>
-        <ProductAvailability>20</ProductAvailability>
+        <ProductAvailability>21</ProductAvailability>
         <SupplyDate>
           <SupplyDateRole>08</SupplyDateRole>
           <Date dateformat="00">20260201</Date>
@@ -2336,7 +2336,7 @@
           <SupplierRole>13</SupplierRole>
           <SupplierName>Standaard</SupplierName>
         </Supplier>
-        <ProductAvailability>20</ProductAvailability>
+        <ProductAvailability>21</ProductAvailability>
         <SupplyDate>
           <SupplyDateRole>08</SupplyDateRole>
           <Date dateformat="00">20260101</Date>
@@ -2717,7 +2717,7 @@
           <SupplierRole>13</SupplierRole>
           <SupplierName>Standaard</SupplierName>
         </Supplier>
-        <ProductAvailability>20</ProductAvailability>
+        <ProductAvailability>21</ProductAvailability>
         <SupplyDate>
           <SupplyDateRole>08</SupplyDateRole>
           <Date dateformat="00">20260101</Date>
